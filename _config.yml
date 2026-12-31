@@ -1,0 +1,7 @@
+title: Three ads from one picture
+description: Make testable static ads by chatting with an AI assistant over MCP. The prompts, the mistake we made, the fix and what it cost.
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+image: /images/one-picture.jpg
